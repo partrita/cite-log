@@ -1,5 +1,8 @@
 # 🔖 cite-log
 
+[![Release](https://img.shields.io/github/v/release/partrita/cite-log?display_name=tag)](https://github.com/partrita/cite-log/releases)
+[![License](https://img.shields.io/github/license/partrita/cite-log.svg)](https://github.com/partrita/cite-log/blob/main/LICENSE)
+
 > **크로스플랫폼 스마트 인용 & 문장 수집기**  
 > 마우스 드래그 & 우클릭 한 번으로 웹페이지의 핵심 문장과 메타데이터(URL, 제목, 일시)를 수집하고, 로컬 폴더에 정리하여 논문과 발표자료용 콜라주로 엮어냅니다.
 
